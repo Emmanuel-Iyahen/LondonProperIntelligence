@@ -1,0 +1,9 @@
+2025-11-01 15:57:52 | INFO     | app.services.prediction_service:load_model:25 - Prediction model loaded successfully
+2025-11-01 15:58:36 | INFO     | app.services.prediction_service:load_model:25 - Prediction model loaded successfully
+2025-11-01 15:58:36 | INFO     | main:startup_event:39 - Starting London Property Intelligence API
+2025-11-01 15:58:36 | INFO     | main:startup_event:40 - Environment: London Property Intelligence API v1.0.0
+2025-11-01 15:59:46 | INFO     | main:shutdown_event:45 - Shutting down London Property Intelligence API
+2025-11-01 15:59:47 | INFO     | app.services.prediction_service:load_model:25 - Prediction model loaded successfully
+2025-11-01 15:59:47 | INFO     | main:startup_event:39 - Starting London Property Intelligence API
+2025-11-01 15:59:47 | INFO     | main:startup_event:40 - Environment: London Property Intelligence API v1.0.0
+2025-11-01 16:18:35 | INFO     | main:shutdown_event:45 - Shutting down London Property Intelligence API
